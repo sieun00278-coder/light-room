@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수장고 — 자료 모으기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+KR:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="studio">
+  <header>
+    <p class="latin">The Archive</p>
+    <h1>수장고</h1>
+    <p>이미지, 링크, 글귀를 모으면 <a href="index.html#mine" target="gallery">나의 전시실</a>에 액자로 걸립니다.</p>
+  </header>
+
+  <form class="add">
+    <label class="drop">
+      <input type="file" name="file" accept="image/*" multiple>
+      <span>이미지를 끌어 놓거나, 눌러서 고르거나, 붙여넣기(Ctrl+V) 하세요</span>
+      <small class="picked"></small>
+    </label>
+    <label>제목<input name="title" maxlength="120" placeholder="비워 두면 자동으로 붙습니다"></label>
+    <label>작가 · 출처<input name="artist" maxlength="120"></label>
+    <label>이미지 주소<input name="image" type="url" placeholder="https://…"></label>
+    <label>참고 링크<input name="link" type="url" placeholder="https://…"></label>
+    <label>메모<textarea name="memo" rows="4" maxlength="2000"></textarea></label>
+    <button type="submit">수장고에 담기</button>
+    <p class="status" role="status"></p>
+  </form>
+
+  <section class="shelf">
+    <div class="shelf-head">
+      <h2>소장품 <span class="count"></span></h2>
+      <input type="search" class="search" placeholder="검색" aria-label="소장품 검색">
+      <button type="button" class="export">백업 저장</button>
+      <label class="import">백업 불러오기<input type="file" accept="application/json,.json" hidden></label>
+    </div>
+    <ul class="list"></ul>
+  </section>
+
+  <script src="js/store.js"></script>
+  <script src="js/collect.js"></script>
+</body>
+</html>

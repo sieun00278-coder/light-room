@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>빛의 방 — 명화 전시관</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+KR:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#entrance">빛의 방</a>
+    <nav>
+      <a href="#hall">전시실</a>
+      <a href="#mine">나의 전시실</a>
+      <button type="button" class="open-collect">수장고 열기 <span class="count"></span></button>
+    </nav>
+  </header>
+
+  <section id="entrance" class="entrance">
+    <p class="latin">The Room of Light</p>
+    <h1>빛의 방</h1>
+    <p class="lead">오백 년의 그림 여덟 점을 천천히 걸으며 만나는 전시.<br>마음에 남는 것은 당신의 수장고에 담아 두세요.</p>
+    <a class="enter" href="#hall">입장하기</a>
+  </section>
+
+  <main id="hall" class="walk">
+    <div class="stage">
+      <div class="track"></div>
+      <div class="floor"></div>
+      <div class="progress"><i></i></div>
+      <p class="hint">스크롤하거나 ← → 키로 걸어 보세요</p>
+    </div>
+  </main>
+  <div id="mine"></div>
+
+  <footer>
+    <p>전시 작품은 모두 저작권 보호기간이 끝난 작품입니다. 이미지: Wikimedia Commons</p>
+  </footer>
+
+  <dialog class="detail">
+    <button type="button" class="close" aria-label="닫기">✕</button>
+    <button type="button" class="step prev" aria-label="이전 작품">‹</button>
+    <figure class="view"></figure>
+    <aside class="note">
+      <p class="room"></p>
+      <h2></h2>
+      <p class="by"></p>
+      <p class="meta"></p>
+      <p class="desc"></p>
+      <a class="source" target="_blank" rel="noopener noreferrer">원문 링크 열기</a>
+      <button type="button" class="keep">수장고에 담기</button>
+    </aside>
+    <button type="button" class="step next" aria-label="다음 작품">›</button>
+  </dialog>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
